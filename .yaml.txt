@@ -1,0 +1,690 @@
+port: 7890
+socks-port: 7891
+mixed-port: 7892
+allow-lan: true
+mode: rule
+log-level: info
+ipv6: false
+tcp-concurrent: true
+unified-delay: true
+find-process-mode: strict
+
+tun:
+  enable: true
+  stack: system
+  dns-hijack:
+    - any:53
+  auto-route: true
+  auto-detect-interface: true
+  strict-route: true
+
+dns:
+  enable: true
+  ipv6: false
+  use-system-hosts: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - https://dns.cloudflare.com/dns-query
+    - https://doh.pub/dns-query
+    - tls://8.8.8.8:853
+  fallback:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+  nameserver-policy:
+    'geosite:geolocation-cn': https://dns.alidns.com/dns-query
+    '+.openai.com,+.claude.ai,+.anthropic.com': https://dns.cloudflare.com/dns-query
+
+proxies:
+  - name: SG-001
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj001_area-SG
+    password: Chen9921
+  - name: SG-002
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj002_area-SG
+    password: Chen9921
+  - name: SG-003
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj003_area-SG
+    password: Chen9921
+  - name: SG-004
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj004_area-SG
+    password: Chen9921
+  - name: SG-005
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj005_area-SG
+    password: Chen9921
+  - name: SG-006
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj006_area-SG
+    password: Chen9921
+  - name: SG-007
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj007_area-SG
+    password: Chen9921
+  - name: SG-008
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj008_area-SG
+    password: Chen9921
+  - name: SG-009
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj009_area-SG
+    password: Chen9921
+  - name: SG-010
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj010_area-SG
+    password: Chen9921
+  - name: SG-011
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj011_area-SG
+    password: Chen9921
+  - name: SG-012
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj012_area-SG
+    password: Chen9921
+  - name: SG-013
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj013_area-SG
+    password: Chen9921
+  - name: SG-014
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj014_area-SG
+    password: Chen9921
+  - name: SG-015
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj015_area-SG
+    password: Chen9921
+  - name: SG-016
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj016_area-SG
+    password: Chen9921
+  - name: SG-017
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj017_area-SG
+    password: Chen9921
+  - name: SG-018
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj018_area-SG
+    password: Chen9921
+  - name: SG-019
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj019_area-SG
+    password: Chen9921
+  - name: SG-020
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj020_area-SG
+    password: Chen9921
+  - name: SG-021
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj021_area-SG
+    password: Chen9921
+  - name: SG-022
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj022_area-SG
+    password: Chen9921
+  - name: SG-023
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj023_area-SG
+    password: Chen9921
+  - name: SG-024
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj024_area-SG
+    password: Chen9921
+  - name: SG-025
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj025_area-SG
+    password: Chen9921
+  - name: SG-026
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj026_area-SG
+    password: Chen9921
+  - name: SG-027
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj027_area-SG
+    password: Chen9921
+  - name: SG-028
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj028_area-SG
+    password: Chen9921
+  - name: SG-029
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj029_area-SG
+    password: Chen9921
+  - name: SG-030
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj030_area-SG
+    password: Chen9921
+  - name: SG-031
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj031_area-SG
+    password: Chen9921
+  - name: SG-032
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj032_area-SG
+    password: Chen9921
+  - name: SG-033
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj033_area-SG
+    password: Chen9921
+  - name: SG-034
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj034_area-SG
+    password: Chen9921
+  - name: SG-035
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj035_area-SG
+    password: Chen9921
+  - name: SG-036
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj036_area-SG
+    password: Chen9921
+  - name: SG-037
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj037_area-SG
+    password: Chen9921
+  - name: SG-038
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj038_area-SG
+    password: Chen9921
+  - name: SG-039
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj039_area-SG
+    password: Chen9921
+  - name: SG-040
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj040_area-SG
+    password: Chen9921
+  - name: SG-041
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj041_area-SG
+    password: Chen9921
+  - name: SG-042
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj042_area-SG
+    password: Chen9921
+  - name: SG-043
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj043_area-SG
+    password: Chen9921
+  - name: SG-044
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj044_area-SG
+    password: Chen9921
+  - name: SG-045
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj045_area-SG
+    password: Chen9921
+  - name: SG-046
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj046_area-SG
+    password: Chen9921
+  - name: SG-047
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj047_area-SG
+    password: Chen9921
+  - name: SG-048
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj048_area-SG
+    password: Chen9921
+  - name: SG-049
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj049_area-SG
+    password: Chen9921
+  - name: SG-050
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj050_area-SG
+    password: Chen9921
+  - name: SG-051
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj051_area-SG
+    password: Chen9921
+  - name: SG-052
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj052_area-SG
+    password: Chen9921
+  - name: SG-053
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj053_area-SG
+    password: Chen9921
+  - name: SG-054
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj054_area-SG
+    password: Chen9921
+  - name: SG-055
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj055_area-SG
+    password: Chen9921
+  - name: SG-056
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj056_area-SG
+    password: Chen9921
+  - name: SG-057
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj057_area-SG
+    password: Chen9921
+  - name: SG-058
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj058_area-SG
+    password: Chen9921
+  - name: SG-059
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj059_area-SG
+    password: Chen9921
+  - name: SG-060
+    type: socks5
+    server: proxy.smartproxycn.com
+    port: 1000
+    username: rcgj060_area-SG
+    password: Chen9921
+
+proxy-groups:
+  - name: 🌍 Auto Select
+    type: url-test
+    proxies:
+      - SG-001
+      - SG-002
+      - SG-003
+      - SG-004
+      - SG-005
+      - SG-006
+      - SG-007
+      - SG-008
+      - SG-009
+      - SG-010
+      - SG-011
+      - SG-012
+      - SG-013
+      - SG-014
+      - SG-015
+      - SG-016
+      - SG-017
+      - SG-018
+      - SG-019
+      - SG-020
+      - SG-021
+      - SG-022
+      - SG-023
+      - SG-024
+      - SG-025
+      - SG-026
+      - SG-027
+      - SG-028
+      - SG-029
+      - SG-030
+      - SG-031
+      - SG-032
+      - SG-033
+      - SG-034
+      - SG-035
+      - SG-036
+      - SG-037
+      - SG-038
+      - SG-039
+      - SG-040
+      - SG-041
+      - SG-042
+      - SG-043
+      - SG-044
+      - SG-045
+      - SG-046
+      - SG-047
+      - SG-048
+      - SG-049
+      - SG-050
+      - SG-051
+      - SG-052
+      - SG-053
+      - SG-054
+      - SG-055
+      - SG-056
+      - SG-057
+      - SG-058
+      - SG-059
+      - SG-060
+    url: http://www.gstatic.com/generate_204
+    interval: 180
+    timeout: 1500
+    tolerance: 80
+    lazy: true
+
+  - name: 🌍 Load Balance
+    type: load-balance
+    strategy: consistent-hashing
+    proxies:
+      - SG-001
+      - SG-002
+      - SG-003
+      - SG-004
+      - SG-005
+      - SG-006
+      - SG-007
+      - SG-008
+      - SG-009
+      - SG-010
+      - SG-011
+      - SG-012
+      - SG-013
+      - SG-014
+      - SG-015
+      - SG-016
+      - SG-017
+      - SG-018
+      - SG-019
+      - SG-020
+      - SG-021
+      - SG-022
+      - SG-023
+      - SG-024
+      - SG-025
+      - SG-026
+      - SG-027
+      - SG-028
+      - SG-029
+      - SG-030
+      - SG-031
+      - SG-032
+      - SG-033
+      - SG-034
+      - SG-035
+      - SG-036
+      - SG-037
+      - SG-038
+      - SG-039
+      - SG-040
+      - SG-041
+      - SG-042
+      - SG-043
+      - SG-044
+      - SG-045
+      - SG-046
+      - SG-047
+      - SG-048
+      - SG-049
+      - SG-050
+      - SG-051
+      - SG-052
+      - SG-053
+      - SG-054
+      - SG-055
+      - SG-056
+      - SG-057
+      - SG-058
+      - SG-059
+      - SG-060
+
+  - name: 🌍 Global Proxy
+    type: select
+    proxies:
+      - 🌍 Auto Select
+      - 🌍 Load Balance
+      - SG-001
+      - SG-002
+      - SG-003
+      - SG-004
+      - SG-005
+      - SG-006
+      - SG-007
+      - SG-008
+      - SG-009
+      - SG-010
+      - SG-011
+      - SG-012
+      - SG-013
+      - SG-014
+      - SG-015
+      - SG-016
+      - SG-017
+      - SG-018
+      - SG-019
+      - SG-020
+      - SG-021
+      - SG-022
+      - SG-023
+      - SG-024
+      - SG-025
+      - SG-026
+      - SG-027
+      - SG-028
+      - SG-029
+      - SG-030
+      - SG-031
+      - SG-032
+      - SG-033
+      - SG-034
+      - SG-035
+      - SG-036
+      - SG-037
+      - SG-038
+      - SG-039
+      - SG-040
+      - SG-041
+      - SG-042
+      - SG-043
+      - SG-044
+      - SG-045
+      - SG-046
+      - SG-047
+      - SG-048
+      - SG-049
+      - SG-050
+      - SG-051
+      - SG-052
+      - SG-053
+      - SG-054
+      - SG-055
+      - SG-056
+      - SG-057
+      - SG-058
+      - SG-059
+      - SG-060
+      - DIRECT
+
+  - name: 🤖 AI
+    type: select
+    proxies:
+      - 🌍 Auto Select
+      - DIRECT
+
+  - name: 📺 Streaming
+    type: select
+    proxies:
+      - 🌍 Auto Select
+      - DIRECT
+
+  - name: 🎮 Game
+    type: select
+    proxies:
+      - 🌍 Auto Select
+      - DIRECT
+
+rule-providers:
+  reject:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt"
+    path: ./ruleset/reject.yaml
+    interval: 86400
+  icloud:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt"
+    path: ./ruleset/icloud.yaml
+    interval: 86400
+  apple:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/apple.txt"
+    path: ./ruleset/apple.yaml
+    interval: 86400
+  google:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt"
+    path: ./ruleset/google.yaml
+    interval: 86400
+  proxy:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt"
+    path: ./ruleset/proxy.yaml
+    interval: 86400
+  direct:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt"
+    path: ./ruleset/direct.yaml
+    interval: 86400
+  private:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt"
+    path: ./ruleset/private.yaml
+    interval: 86400
+  lan:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lan.txt"
+    path: ./ruleset/lan.yaml
+    interval: 86400
+
+rules:
+  - RULE-SET, reject, REJECT
+  - RULE-SET, private, DIRECT
+  - RULE-SET, lan, DIRECT
+  - RULE-SET, icloud, DIRECT
+  - RULE-SET, apple, DIRECT
+  - RULE-SET, direct, DIRECT
+  - GEOIP, CN, DIRECT
+  - RULE-SET, google, 🌍 Auto Select
+  - RULE-SET, proxy, 🌍 Auto Select
+  - DOMAIN-SUFFIX, openai.com, 🤖 AI
+  - DOMAIN-SUFFIX, claude.ai, 🤖 AI
+  - DOMAIN-SUFFIX, anthropic.com, 🤖 AI
+  - DOMAIN-SUFFIX, netflix.com, 📺 Streaming
+  - DOMAIN-SUFFIX, disneyplus.com, 📺 Streaming
+  - DOMAIN-KEYWORD, steam, 🎮 Game
+  - DOMAIN-KEYWORD, epicgames, 🎮 Game
+  - MATCH, 🌍 Global Proxy
